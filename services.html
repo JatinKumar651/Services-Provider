@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Services - ServEase</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">ServEase</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Browse Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="provider.html">Become a Provider</a></li>
+          <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carousel Hero Section (same as index) -->
+  <section class="hero p-0">
+    <div id="mainCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Home Cleaning" style="max-height: 480px; object-fit: cover;">
+          <div class="carousel-caption d-none d-md-block">
+            <h1 class="display-5 fw-bold">Browse & Book Trusted Services</h1>
+            <p class="lead">Find the right expert for any task, anytime.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Tech Support" style="max-height: 480px; object-fit: cover;">
+          <div class="carousel-caption d-none d-md-block">
+            <h1 class="display-5 fw-bold">Expert Help, Anytime</h1>
+            <p class="lead">From home cleaning to tech support, find the right expert for any task.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Booking" style="max-height: 480px; object-fit: cover;">
+          <div class="carousel-caption d-none d-md-block">
+            <h1 class="display-5 fw-bold">Easy Booking & Instant Confirmation</h1>
+            <p class="lead">Book services in seconds with our intuitive platform and get instant confirmation.</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Testimonials/Quotes Section (same as index) -->
+  <section class="py-5 bg-white">
+    <div class="container">
+      <h2 class="text-center mb-5">What Our Users Say</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100 p-4 quote-card">
+            <blockquote class="blockquote mb-0">
+              <p>"Servease made it so easy to find a reliable cleaner for my apartment. The booking was seamless and the service was top-notch!"</p>
+              <footer class="blockquote-footer mt-3">Priya S., <cite title="Source Title">Homeowner</cite></footer>
+            </blockquote>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100 p-4 quote-card">
+            <blockquote class="blockquote mb-0">
+              <p>"I love how I can compare providers and read real reviews. I found a great math tutor for my son in minutes!"</p>
+              <footer class="blockquote-footer mt-3">Rahul M., <cite title="Source Title">Parent</cite></footer>
+            </blockquote>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100 p-4 quote-card">
+            <blockquote class="blockquote mb-0">
+              <p>"As a service provider, Servease helped me reach more clients and manage my bookings easily. Highly recommended!"</p>
+              <footer class="blockquote-footer mt-3">Anjali K., <cite title="Source Title">Service Provider</cite></footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Search & Filters -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col-md-4 mb-2 mb-md-0">
+          <input type="text" id="searchInput" class="form-control" placeholder="Search services...">
+        </div>
+        <div class="col-md-2 mb-2 mb-md-0">
+          <select id="typeFilter" class="form-select">
+            <option value="">All Types</option>
+            <option value="Home">Home</option>
+            <option value="Tech">Tech</option>
+            <option value="Tutoring">Tutoring</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="col-md-2 mb-2 mb-md-0">
+          <select id="priceFilter" class="form-select">
+            <option value="">Any Price</option>
+            <option value="0-50">$0-50</option>
+            <option value="51-100">$51-100</option>
+            <option value="101-200">$101-200</option>
+            <option value="200+">$200+</option>
+          </select>
+        </div>
+        <div class="col-md-2 mb-2 mb-md-0">
+          <select id="ratingFilter" class="form-select">
+            <option value="">Any Rating</option>
+            <option value="4">4+ stars</option>
+            <option value="3">3+ stars</option>
+            <option value="2">2+ stars</option>
+          </select>
+        </div>
+        <div class="col-md-2">
+          <button class="btn btn-primary w-100" id="clearFilters">Clear</button>
+        </div>
+      </div>
+      <div class="row" id="servicesList">
+        <!-- Services will be rendered here -->
+      </div>
+      <!-- Service Feature Highlights -->
+      <div class="row mt-5">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm p-3">
+            <h5 class="fw-bold">Verified Providers</h5>
+            <p>All service providers are background-checked and verified for your safety and peace of mind.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm p-3">
+            <h5 class="fw-bold">Flexible Scheduling</h5>
+            <p>Book services at your convenience with instant confirmation and flexible rescheduling options.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm p-3">
+            <h5 class="fw-bold">Transparent Pricing</h5>
+            <p>No hidden fees. See upfront pricing and detailed service descriptions before you book.</p>
+          </div>
+        </div>
+      </div>
+      <!-- FAQ Section -->
+      <div class="row mt-5">
+        <div class="col-12">
+          <h3 class="mb-3">Frequently Asked Questions</h3>
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faq1">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">
+                  How do I book a service?
+                </button>
+              </h2>
+              <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="faq1" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Simply browse available services, select your preferred provider, and click 'Book Now'.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faq2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                  Can I reschedule or cancel a booking?
+                </button>
+              </h2>
+              <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="faq2" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Yes, you can manage your bookings from your account dashboard.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faq3">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                  How are providers rated?
+                </button>
+              </h2>
+              <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="faq3" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Providers are rated by customers after each completed service. You can read reviews on each provider's profile.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer mt-auto py-3 bg-primary text-white">
+    <div class="container text-center">
+      <div class="mb-2">
+        <a href="https://facebook.com" target="_blank" class="text-white me-3"><i class="bi bi-facebook fs-4"></i></a>
+        <a href="https://instagram.com" target="_blank" class="text-white me-3"><i class="bi bi-instagram fs-4"></i></a>
+        <a href="https://wa.me/" target="_blank" class="text-white me-3"><i class="bi bi-whatsapp fs-4"></i></a>
+        <a href="https://linkedin.com" target="_blank" class="text-white"><i class="bi bi-linkedin fs-4"></i></a>
+      </div>
+      <span>&copy; 2025 ServEase. All rights reserved. | Copyright</span>
+    </div>
+  </footer>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Fetch and render services from backend
+    let services = [];
+    let users = [];
+    function getCurrentUserId() {
+      const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+      return currentUser ? currentUser.id : null;
+    }
+
+    async function fetchServices() {
+      const resp = await fetch('http://localhost:3000/api/services');
+      services = await resp.json();
+      await fetchUsers();
+      renderServices();
+    }
+    async function fetchUsers() {
+      const resp = await fetch('http://localhost:3000/api/users');
+      users = await resp.json();
+    }
+    function getProviderName(providerId) {
+      const provider = users.find(u => u.id === providerId);
+      return provider ? provider.username : 'Unknown';
+    }
+    function renderServices() {
+      const search = document.getElementById('searchInput').value.toLowerCase();
+      const type = document.getElementById('typeFilter').value;
+      const price = document.getElementById('priceFilter').value;
+      const rating = document.getElementById('ratingFilter').value;
+      let filtered = services.filter(s =>
+        (!search || s.name.toLowerCase().includes(search) || s.description.toLowerCase().includes(search)) &&
+        (!type || s.type === type) &&
+        (!price ||
+          (price === '0-50' && s.price <= 50) ||
+          (price === '51-100' && s.price > 50 && s.price <= 100) ||
+          (price === '101-200' && s.price > 100 && s.price <= 200) ||
+          (price === '200+' && s.price > 200)
+        ) &&
+        (!rating || (s.reviews && s.reviews.length && (s.reviews.reduce((a, r) => a + r.rating, 0) / s.reviews.length) >= parseInt(rating)))
+      );
+      const list = document.getElementById('servicesList');
+      list.innerHTML = filtered.length ? filtered.map(s => {
+        const avgRating = s.reviews && s.reviews.length ? (s.reviews.reduce((a, r) => a + r.rating, 0) / s.reviews.length).toFixed(1) : 'N/A';
+        return `
+          <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card h-100 service-card shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">${s.name}</h5>
+                <div class="mb-2"><span class="badge bg-secondary">${s.type}</span></div>
+                <p class="card-text">${s.description}</p>
+                <div class="mb-2">Provider: <strong>${getProviderName(s.providerId)}</strong></div>
+                <div class="mb-2">Price: <strong>$${s.price}</strong></div>
+                <div class="mb-2">Rating: <span class="text-warning">${avgRating !== 'N/A' ? '★'.repeat(Math.round(avgRating)) : ''}</span> (${avgRating})</div>
+                <button class="btn btn-accent w-100 mb-2" onclick="openBookModal(${s.id})">Book Now</button>
+                <button class="btn btn-outline-primary w-100" onclick="openReviewModal(${s.id}, ${s.providerId})">Leave Review</button>
+                <div class="mt-3">
+                  <strong>Reviews:</strong>
+                  <ul class="list-unstyled mb-0">
+                    ${(s.reviews && s.reviews.length) ? s.reviews.map(r => `<li><b>${getProviderName(r.userId)}</b>: ${'★'.repeat(r.rating)} - ${r.comment}</li>`).join('') : '<li>No reviews yet.</li>'}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('') : '<div class="col-12 text-center">No services found.</div>';
+    }
+    document.getElementById('searchInput').addEventListener('input', renderServices);
+    document.getElementById('typeFilter').addEventListener('change', renderServices);
+    document.getElementById('priceFilter').addEventListener('change', renderServices);
+    document.getElementById('ratingFilter').addEventListener('change', renderServices);
+    document.getElementById('clearFilters').addEventListener('click', function() {
+      document.getElementById('searchInput').value = '';
+      document.getElementById('typeFilter').value = '';
+      document.getElementById('priceFilter').value = '';
+      document.getElementById('ratingFilter').value = '';
+      renderServices();
+    });
+
+    // Booking Modal
+    function openBookModal(serviceId) {
+      const userId = getCurrentUserId();
+      if (!userId) {
+        alert('You must be logged in to book a service.');
+        return;
+      }
+      const date = prompt('Enter booking date (YYYY-MM-DD):');
+      if (!date) return;
+      const time = prompt('Enter booking time (e.g. 14:00):');
+      if (!time) return;
+      const timeToReach = prompt('Enter time to reach (e.g. 30min):');
+      if (!timeToReach) return;
+      bookService(userId, serviceId, date, time, timeToReach);
+    }
+    async function bookService(userId, serviceId, date, time, timeToReach) {
+      try {
+        const resp = await fetch('http://localhost:3000/api/book', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ userId, serviceId, date, time, timeToReach })
+        });
+        const data = await resp.json();
+        if (resp.ok) {
+          alert('Service booked successfully!');
+          await fetchServices();
+        } else {
+          alert(data.error || 'Booking failed.');
+        }
+      } catch (err) {
+        alert('Server error. Please try again later.');
+      }
+    }
+
+    // Review Modal
+    function openReviewModal(serviceId, providerId) {
+      const userId = getCurrentUserId();
+      if (!userId) {
+        alert('You must be logged in to leave a review.');
+        return;
+      }
+      const rating = prompt('Enter rating (1-5):');
+      if (!rating || isNaN(rating) || rating < 1 || rating > 5) return alert('Invalid rating.');
+      const comment = prompt('Enter your review:');
+      if (!comment) return;
+      leaveReview(userId, serviceId, providerId, parseInt(rating), comment);
+    }
+    async function leaveReview(userId, serviceId, providerId, rating, comment) {
+      try {
+        const resp = await fetch('http://localhost:3000/api/review', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ userId, serviceId, providerId, rating, comment })
+        });
+        const data = await resp.json();
+        if (resp.ok) {
+          alert('Review submitted!');
+          await fetchServices();
+        } else {
+          alert(data.error || 'Review failed.');
+        }
+      } catch (err) {
+        alert('Server error. Please try again later.');
+      }
+    }
+
+    // Initial fetch
+    fetchServices();
+  </script>
+</body>
+</html> 

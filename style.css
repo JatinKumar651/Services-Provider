@@ -1,0 +1,156 @@
+:root {
+  --primary: #555879;
+  --secondary: #98A1BC;
+  --accent: #DED3C4;
+  --background: #F4EBD3;
+  --bs-primary: var(--primary);
+  --bs-secondary: var(--secondary);
+}
+
+body {
+  background: var(--background);
+  color: var(--primary);
+}
+
+.bg-primary {
+  background-color: var(--primary) !important;
+}
+
+.btn-accent {
+  background: var(--accent);
+  color: var(--primary);
+  border: none;
+  transition: box-shadow 0.2s, transform 0.2s, background 0.2s;
+}
+.btn-accent:hover, .btn-accent:focus {
+  background: var(--secondary);
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(85,88,121,0.15);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.hero {
+  min-height: 60vh;
+  background: linear-gradient(120deg, var(--primary) 60%, var(--secondary) 100%);
+  color: #fff;
+  animation: fadeIn 1.2s;
+}
+
+.service-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.service-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 32px rgba(85,88,121,0.18);
+}
+
+footer.footer {
+  background: var(--primary);
+  color: #fff;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: none; }
+}
+
+input, select, textarea {
+  border-radius: 0.375rem !important;
+  border: 1px solid var(--secondary) !important;
+}
+
+.card-title {
+  color: var(--primary);
+}
+
+.card {
+  border: none;
+  background: var(--accent);
+}
+
+.navbar {
+  background: var(--primary) !important;
+}
+
+.nav-link, .navbar-brand {
+  color: #fff !important;
+  transition: color 0.2s;
+}
+
+.nav-link:hover, .navbar-brand:hover {
+  color: var(--accent) !important;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--secondary);
+  border-radius: 4px;
+}
+
+/* Carousel captions */
+.carousel-caption {
+  background: rgba(85, 88, 121, 0.55);
+  border-radius: 1rem;
+  padding: 2rem 2.5rem;
+  box-shadow: 0 4px 24px rgba(85,88,121,0.12);
+  animation: fadeIn 1.2s;
+}
+
+.carousel-item img {
+  transition: filter 0.5s;
+}
+.carousel-item.active img {
+  filter: brightness(0.85);
+}
+
+/* Quote/testimonial cards */
+.quote-card {
+  background: var(--background);
+  border-left: 6px solid var(--primary);
+  border-radius: 1rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+  box-shadow: 0 2px 12px rgba(85,88,121,0.08);
+}
+.quote-card:hover {
+  box-shadow: 0 8px 32px rgba(85,88,121,0.18);
+  transform: translateY(-4px) scale(1.02);
+}
+.blockquote {
+  font-size: 1.1rem;
+  color: var(--primary);
+}
+.blockquote-footer {
+  color: var(--secondary);
+}
+
+/* Call to Action Section */
+.bg-accent {
+  background: var(--accent) !important;
+}
+.bg-accent .btn-primary {
+  background: var(--primary);
+  border: none;
+}
+.bg-accent .btn-outline-primary {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.bg-accent .btn-outline-primary:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .hero { min-height: 40vh; }
+  .service-card { margin-bottom: 1rem; }
+  .carousel-caption {
+    padding: 1rem 0.5rem;
+    font-size: 1rem;
+  }
+  .quote-card {
+    padding: 1.2rem !important;
+  }
+} 

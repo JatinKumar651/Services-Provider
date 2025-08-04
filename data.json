@@ -1,0 +1,285 @@
+{
+  "users": [
+    {
+      "id": 1753521881265,
+      "username": "jash",
+      "email": "jash3106@gmail.com",
+      "password": "jash1010",
+      "phone": "+91-9876543210",
+      "address": "123 Main St, Delhi, India",
+      "profilePicture": "https://randomuser.me/api/portraits/men/1.jpg",
+      "isProvider": false,
+      "createdAt": "2025-07-26T09:24:41.265Z",
+      "lastLogin": null,
+      "lastLoginIP": null,
+      "status": "active"
+    },
+    {
+      "id": 1753521942805,
+      "username": "guri",
+      "email": "guri0111@gmail.com",
+      "password": "guri0111",
+      "phone": "+91-9123456780",
+      "address": "456 Tech Park, Chandigarh, India",
+      "profilePicture": "https://randomuser.me/api/portraits/men/2.jpg",
+      "isProvider": true,
+      "bio": "Experienced tech specialist with 8+ years in IT support and consulting. Passionate about helping clients solve complex technical issues.",
+      "experience": "8 years",
+      "skills": [
+        "Networking",
+        "PC Repair",
+        "Cloud Services",
+        "Customer Support"
+      ],
+      "contact": {
+        "phone": "+91-9123456780",
+        "email": "guri0111@gmail.com"
+      },
+      "ratingsSummary": {
+        "average": 4.5,
+        "totalReviews": 12
+      },
+      "createdAt": "2025-07-26T09:25:42.805Z",
+      "lastLogin": "2025-07-27T15:32:11.212Z",
+      "lastLoginIP": "192.168.1.10",
+      "status": "active",
+      "services": [
+        1753524110039,
+        1753527288866,
+        1753528437411
+      ],
+      "reviews": [
+        {
+          "userId": 1753521942805,
+          "serviceId": 1753524110039,
+          "providerId": 1753521942805,
+          "rating": 4,
+          "comment": "Excellent service, very professional and quick to respond."
+        },
+        {
+          "userId": 1753521881265,
+          "serviceId": 1753524110039,
+          "providerId": 1753521942805,
+          "rating": 5,
+          "comment": "Solved my laptop issue in no time! Highly recommended."
+        },
+        {
+          "userId": 1753521942805,
+          "serviceId": 1753524110039,
+          "providerId": 1753521942805,
+          "rating": 4,
+          "comment": "Very Good"
+        },
+        {
+          "userId": 1753521942805,
+          "serviceId": 1753524110039,
+          "providerId": 1753521942805,
+          "rating": 4,
+          "comment": "Very Good"
+        }
+      ],
+      "bookings": [
+        {
+          "userId": 1753521942805,
+          "serviceId": 1753524110039,
+          "date": "2025-08-29",
+          "time": "14:00",
+          "timeToReach": "30 min"
+        }
+      ]
+    },
+    {
+      "id": 1753522000000,
+      "username": "anita",
+      "email": "anita.kumar@gmail.com",
+      "password": "anitapass",
+      "phone": "+91-9988776655",
+      "address": "789 Tutor Lane, Mumbai, India",
+      "profilePicture": "https://randomuser.me/api/portraits/women/3.jpg",
+      "isProvider": true,
+      "bio": "Passionate math tutor with 5 years of experience helping students excel in board exams.",
+      "experience": "5 years",
+      "skills": [
+        "Mathematics",
+        "Exam Prep",
+        "Mentoring"
+      ],
+      "contact": {
+        "phone": "+91-9988776655",
+        "email": "anita.kumar@gmail.com"
+      },
+      "ratingsSummary": {
+        "average": 4.8,
+        "totalReviews": 8
+      },
+      "createdAt": "2025-07-25T08:15:00.000Z",
+      "lastLogin": "2025-07-26T11:00:00.000Z",
+      "lastLoginIP": "192.168.1.15",
+      "status": "active",
+      "services": [
+        1753528000000
+      ],
+      "reviews": [
+        {
+          "userId": 1753521881265,
+          "serviceId": 1753528000000,
+          "providerId": 1753522000000,
+          "rating": 5,
+          "comment": "Anita is a wonderful tutor, my grades improved a lot!"
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": 1753524110039,
+      "name": "PC & Laptop Repair by Guri",
+      "type": "Tech Support",
+      "category": "Electronics",
+      "price": 20,
+      "currency": "USD",
+      "description": "Comprehensive PC and laptop repair, virus removal, hardware upgrades, and troubleshooting. On-site and remote support available.",
+      "providerId": 1753521942805,
+      "location": "Chandigarh, India",
+      "duration": "1-2 hours",
+      "availability": [
+        "Mon-Fri 10:00-18:00",
+        "Sat 10:00-14:00"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+        "https://images.unsplash.com/photo-1519125323398-675f0ddb6308"
+      ],
+      "tags": [
+        "repair",
+        "tech",
+        "support",
+        "hardware"
+      ],
+      "bookings": [
+        {
+          "userId": 1753521881265,
+          "date": "2025-07-26T12:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "userId": 1753521942805,
+          "serviceId": 1753524110039,
+          "date": "2025-08-29",
+          "time": "14:00",
+          "timeToReach": "30 min"
+        }
+      ],
+      "reviews": [
+        {
+          "userId": 1753521942805,
+          "serviceId": 1753524110039,
+          "providerId": 1753521942805,
+          "rating": 4,
+          "comment": "Excellent service, very professional and quick to respond."
+        },
+        {
+          "userId": 1753521881265,
+          "serviceId": 1753524110039,
+          "providerId": 1753521942805,
+          "rating": 5,
+          "comment": "Solved my laptop issue in no time! Highly recommended."
+        },
+        {
+          "userId": 1753521942805,
+          "serviceId": 1753524110039,
+          "providerId": 1753521942805,
+          "rating": 4,
+          "comment": "Very Good"
+        }
+      ]
+    },
+    {
+      "id": 1753527288866,
+      "name": "Mathematics Tutoring by Jatin",
+      "type": "Tutoring",
+      "category": "Education",
+      "price": 30,
+      "currency": "USD",
+      "description": "Hi I am Jatin, CSE 3rd year student and tutoring students of 11-12th since 3 years. I specialize in Mathematics and Physics for board and competitive exams.",
+      "providerId": 1753521942805,
+      "location": "Delhi, India",
+      "duration": "1 hour",
+      "availability": [
+        "Mon-Sun 09:00-20:00"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1503676382389-4809596d5290"
+      ],
+      "tags": [
+        "tutoring",
+        "math",
+        "physics",
+        "education"
+      ],
+      "bookings": [],
+      "reviews": []
+    },
+    {
+      "id": 1753528000000,
+      "name": "Board Exam Math Coaching by Anita",
+      "type": "Tutoring",
+      "category": "Education",
+      "price": 25,
+      "currency": "USD",
+      "description": "Personalized math coaching for 10th and 12th board exams. Focus on concepts, problem-solving, and exam strategies.",
+      "providerId": 1753522000000,
+      "location": "Mumbai, India",
+      "duration": "1.5 hours",
+      "availability": [
+        "Mon-Fri 16:00-20:00",
+        "Sat-Sun 10:00-14:00"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1464983953574-0892a716854b"
+      ],
+      "tags": [
+        "math",
+        "coaching",
+        "board exams",
+        "education"
+      ],
+      "bookings": [
+        {
+          "userId": 1753521881265,
+          "date": "2025-07-25T17:00:00.000Z",
+          "status": "completed"
+        }
+      ],
+      "reviews": [
+        {
+          "userId": 1753521881265,
+          "serviceId": 1753528000000,
+          "providerId": 1753522000000,
+          "rating": 5,
+          "comment": "Anita is a wonderful tutor, my grades improved a lot!"
+        }
+      ]
+    },
+    {
+      "id": 1753528437411,
+      "name": "Jash",
+      "type": "Home",
+      "price": 40,
+      "description": "Home Cleaner.",
+      "providerId": 1753521942805,
+      "bookings": [],
+      "reviews": []
+    }
+  ],
+  "questions": [
+    {
+      "question": "hello",
+      "answer": null
+    },
+    {
+      "question": "How data is stored",
+      "answer": null
+    }
+  ]
+}
